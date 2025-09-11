@@ -1,1 +1,11 @@
-
+const readline = require('readline-sync');
+let name = readline.question("Enter Your name ");
+let ans1 = readline.question("Can we add a string to a  number? ");
+let ans2 = readline.questionInt(" What is the value of c in this logic : let  a = 8;   let b = 5;  let c = a+b; ");
+let ans3 = readline.question("what is the output of  let a; conslole.log(a); ");
+let ans4 = readline.question("Is this correct ? let a = '5' ; a = 6; console.log(a+b); output is 12  ");
+//console.log("Hello" + name);
+console.log("Your answer to the question - 'Can we add a string to a  number?' is " + ans1);
+console.log("Your answer to the question - 'What is the value of c in this logic : let  a = 8;   let b = 5;  let c = a+b;' is " + ans2);
+console.log("Your answer to the question - 'what is the output of  let a; conslole.log(a);' is " + ans3);
+console.log("Your answer to the question - 'Is this correct ? let a = '5' ; a = 6; console.log(a+b); output is 12 " + ans4);
